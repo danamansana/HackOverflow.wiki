@@ -1,4 +1,4 @@
-Root
-  App
-    Nav
-    Main
+* Root
+* App
+* Nav
+* Main
