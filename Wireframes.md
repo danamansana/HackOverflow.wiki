@@ -1,7 +1,7 @@
 <h1> Nav Bar  </h1>
     <img src="https://raw.githubusercontent.com/danamansana/HackOverflow/master/images/NavImage.png" width="500" height="240" />
 <h1> New Question <h1>
-<img src="https://raw.githubusercontent.com/danamansana/HackOverflow/master/images/NewQuestionImage.png" width="500" height="240" />
+<img src="https://raw.githubusercontent.com/danamansana/HackOverflow/master/images/NewQuestionImage.png" width="650" height="240" />
 <h1> Question Page with Answers <h1>
 <img src="https://raw.githubusercontent.com/danamansana/HackOverflow/master/images/NavImage.png" width="500" height="240" />
 
