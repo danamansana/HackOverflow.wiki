@@ -1,5 +1,7 @@
 <h1> Nav Bar 
-![](https://raw.githubusercontent.com/danamansana/HackOverflow/master/images/NavImage.png)
+    <img src="https://raw.githubusercontent.com/danamansana/HackOverflow/master/images/NavImage.png" width="220" height="240" />
+
+
 <h1>
 
 <h1> New Question <h1>
