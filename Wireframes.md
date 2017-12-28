@@ -1,5 +1,5 @@
 <h1> Nav Bar 
-    <img src="https://raw.githubusercontent.com/danamansana/HackOverflow/master/images/NavImage.png" width="220" height="240" />
+    <img src="https://raw.githubusercontent.com/danamansana/HackOverflow/master/images/NavImage.png" width="300" height="240" />
 
 
 <h1>
