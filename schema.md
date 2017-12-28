@@ -10,17 +10,12 @@
 <tr><td>created_at</td><td>date</td><td>not null, primary</td></tr>
 <tr><td>updated_at</td><td>date</td><td>not null, primary</td></tr>
 </table>
-<h2> Questions </h2>
+<h2> Items </h2>
 <table>
 <tr><td>id</td><td>int</td><td>not null, primary</td></tr>
 <tr><td>author_id</td><td>int</td><td>not null, indexed</td></tr>
-<tr><td>body</td><td>string</td><td>not null, indexed</td></tr>
-</table>
-<h2> Answers </h2>
-<table>
-<tr><td>id</td><td>int</td><td>not null, primary</td></tr>
-<tr><td>author_id</td><td>int</td><td>not null, indexed</td></tr>
-<tr><td>question_id</td><td>int</td><td>not null, indexed</td></tr>
+<tr><td>parent_id</td><td>int</td><td>not null, indexed</td></tr>
+<tr><td>parent_type</td><td>string</td><td>not null</td></tr>
 <tr><td>body</td><td>string</td><td>not null</td></tr>
 </table>
 <h2> Likes </h2>
@@ -29,12 +24,4 @@
 <tr><td>author_id</td><td>int</td><td>not null, indexed</td></tr>
 <tr><td>parent_id</td><td>int</td><td>not null, indexed</td></tr>
 <tr><td>parent_type</td><td>string</td><td>not null</td></tr>
-</table>
-<h2> Comments </h2>
-<table>
-<tr><td>id</td><td>int</td><td>not null, primary</td></tr>
-<tr><td>author_id</td><td>int</td><td>not null, indexed</td></tr>
-<tr><td>parent_id</td><td>int</td><td>not null, indexed</td></tr>
-<tr><td>parent_type</td><td>string</td><td>not null</td></tr>
-<tr><td>body</td><td>string</td><td>not null</td></tr>
 </table>
