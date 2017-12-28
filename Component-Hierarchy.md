@@ -4,10 +4,12 @@
 <ul/>
 </ul>
 <br/>
-<ul> NavBar Components
-<ul> 
-<li> SessionButtons Container + Session Buttons </li>
-<li> State: session </li>
+<ul> NavBar 
+<ul> Components: 
+<li> SessionButtons Container + Session Buttons, State: session </li>
+<li> Search Bar </li>
+<li> Link to Questions </li>
+<li> Link to Ask Question </li>
 </ul>
 </ul>
 <br/>
@@ -24,6 +26,8 @@
 <li> Body </li>
 <li> Answers, State: answers, users </li>
 <li> Answer Item, State: answer[:id], user[:id] </li>
+<li> Comments, State: comments, users </li>
+<li> Comment Item, State: comment[:id], user[:id] </li>
 </ul>
 </ul>
 <ul> Session Components
