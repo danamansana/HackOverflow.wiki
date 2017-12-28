@@ -30,6 +30,7 @@
 <li> Comment Item, State: comment[:id], user[:id] </li>
 </ul>
 </ul>
+<br/>
 <ul> Session Components
 <ul>
 <li> SessionForm Container and SessionForm, State: errors </li>
