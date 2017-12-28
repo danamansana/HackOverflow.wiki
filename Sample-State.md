@@ -1,17 +1,11 @@
 <h1> Sample State </h1>
 <ul> {entities: { 
                 <ul>
-                   <ul> answers: {
-                <ul> <li> 1: {body: 'body', id: 1, parent_id: 1, comment_ids: [1,2,3], votes:4, author: 1} </li>
-                     <li> 2: {body: 'body', id: 2, parent_id: 1, comment_ids: [4,5,6], votes:4, author: 1} }</li>
+                   <ul> items: {
+                <ul> <li> 1: {body: 'body', id: 1, parent_id: 1, parent_type:'question' comment_ids: [1,2,3], votes:4, author: 1} </li>
+                     <li> 2: {body: 'body', id: 2, parent_id: 1, parent_type: 'answer', comment_ids: [4,5,6], votes:4, author: 1} }</li>
                    </ul>
-                   questions: {
-            <ul> <li> 1: {body: 'body', id: 1, comment_ids: [1,2,3], answer_ids:[1,2,3] votes:4, author: 1} </li>
-  <li> 2: {body: 'body', id: 2, parent_id: 1, comment_ids: [1,2,3], answer_ids: [4,5,6], votes:4, author: 1} }</li>
-                 </ul>
-                 comments: {
-               <ul> <li> {body: 'body', parent_type: "answer", parent_id: 1, author_id: 2, votes: 5}}</li>
-               </ul>
+              <ul>
                 users: {
                 <ul> <li> 1: {username: 'name', id: 1, question_ids: [1,2], comment_ids: [3], answer_ids: [1,2]}}</li>
                 </ul> 
